@@ -1,0 +1,33 @@
+# Archives
+*.zip
+*.rar
+*.7z
+
+# Build/temp
+build/
+*.tmp
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Python cache just in case
+__pycache__/
+*.pyc
+
+# VS Code / editor junk
+.vscode/
+.idea/
+
+# Arduino libraries 
+libraries/
+
+# Arduino examples
+examples/
+
+# Arduino build cache
+build/
+
+# temp Arduino files
+*.tmp
